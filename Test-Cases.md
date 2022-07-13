@@ -1,7 +1,9 @@
 **Changes to restricted EOV and keywords**
-**- Do the fields show up on the manage dataset page**
-	**- Are they editable**
-	**- Is the data entered saved to the database**
+
+- **Do the fields show up on the manage dataset page**
+	- **Are they editable**
+	- **Is the data entered saved to the database**
+
 **- Do they show up on the dataset page**
 **- Can they be harvested**
 **- Are they entered into Neo4j after being added**
