@@ -1,6 +1,6 @@
-**Changes to restricted EOV and keywords**
-
 Page is tested for the most recent development update
+
+## **Data**
 
 - **Do the fields show up on the manage dataset page**
 	- **Are they viewable**
@@ -20,7 +20,17 @@ Page is tested for the most recent development update
 - **Can datasets have EOVs marked as both open and restricted**
 - **Can datasets have keywords marked as both open and restricted**
 
-**Harvesting**
+## **Searching**
+- **Does the restricted search option come up when selecting an EOV or keyword**
+	- Yes
+- **Does clicking on it add the restricted search parameter to the query**
+	- Yes
+- **When selecting a keyword and performing a restricted search, do datasets marked with the restricted keyword appear**
+	- Yes
+- **When selecting an EOV and performing a restricted search, do datasets marked with the restricted EOV appear**
+	- Yes
+
+## **Harvesting**
 
 - **Are custom fields (restricted EOV and keywords) harvested?**
 	- **Does this include CKAN-to-CKAN**
@@ -32,13 +42,3 @@ Page is tested for the most recent development update
 	- **Does this include when the harvesting CKAN doesn't have the plugin installed**
 	- **Does this include when the fields are empty or null valued**
 		- No
-
-**Searching**
-- **Does the restricted search option come up when selecting an EOV or keyword**
-	- Yes
-- **Does clicking on it add the restricted search parameter to the query**
-	- Yes
-- **When selecting a keyword and performing a restricted search, do datasets marked with the restricted keyword appear**
-	- Yes
-- **When selecting an EOV and performing a restricted search, do datasets marked with the restricted EOV appear**
-	- Yes
