@@ -15,18 +15,20 @@ Page is tested for the most recent development update
 	- Yes
 - **Can they be harvested**
 	- Yes, though without the plugin they may not show up on the CKAN performing the harvesting
-- **Are they entered into Neo4j after being added**
+- **Are they entered into Neo4j after being added (VITALITY Plugin)**
 
 **Harvesting**
 
-- **Are elements that are supposed to be hidden obscured from the harvest?**
-	- **If visibility is updated will the harvesting CKAN change too?**
-		- **If one field is changed, do the rest as well?**
 - **Are custom fields (restricted EOV and keywords) harvested?**
-	- **Does this include coming from the XML as well as CKAN-to-CKAN**
+	- **Does this include CKAN-to-CKAN**
+		- Yes
+	- **Does this include coming from the XML**
+		- Untested
 	- **Does this include when they are hidden by the VITALITY plugin**
+		- No. No harvest for the fields is expected per VITALITY plugin design
 	- **Does this include when the harvesting CKAN doesn't have the plugin installed**
 	- **Does this include when the fields are empty or null valued**
+		- No
 
 **Searching**
 - **Does the restricted search option come up when selecting an EOV or keyword**
