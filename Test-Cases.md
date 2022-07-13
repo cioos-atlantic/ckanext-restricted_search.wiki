@@ -16,6 +16,9 @@ Page is tested for the most recent development update
 - **Can they be harvested**
 	- Yes, though without the plugin they may not show up on the CKAN performing the harvesting
 - **Are they entered into Neo4j after being added (VITALITY Plugin)**
+	- Untested
+- **Can datasets have EOVs marked as both open and restricted**
+- **Can datasets have keywords marked as both open and restricted**
 
 **Harvesting**
 
