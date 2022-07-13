@@ -13,7 +13,7 @@
 - **Are elements that are supposed to be hidden obscured from the harvest?**
 	- **If visibility is updated will the harvesting CKAN change too?**
 		- **If one field is changed, do the rest as well?**
-- **- Are custom fields (restricted EOV and keywords) harvested?**
+- **Are custom fields (restricted EOV and keywords) harvested?**
 	- **Does this include coming from the XML as well as CKAN-to-CKAN**
 	- **Does this include when they are hidden by the VITALITY plugin**
 	- **Does this include when the harvesting CKAN doesn't have the plugin installed**
