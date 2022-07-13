@@ -12,7 +12,9 @@ Page is tested for the most recent development update
 		- Yes
 
 - **Do they show up on the dataset page**
+	- Yes
 - **Can they be harvested**
+	- Yes, though without the plugin they may not show up on the CKAN performing the harvesting
 - **Are they entered into Neo4j after being added**
 
 **Harvesting**
