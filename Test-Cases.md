@@ -1,8 +1,13 @@
 **Changes to restricted EOV and keywords**
 
 - **Do the fields show up on the manage dataset page**
+	- **Are they viewable**
+		- Yes, provided that the CKAN instance is using the schema provided with the plugin
+		- In the future, the schema changes may be combined with the existing installation
 	- **Are they editable**
+		- Yes
 	- **Is the data entered saved to the database**
+		- Yes
 
 - **Do they show up on the dataset page**
 - **Can they be harvested**
