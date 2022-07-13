@@ -1,5 +1,7 @@
 **Changes to restricted EOV and keywords**
 
+Page is tested for the most recent development update
+
 - **Do the fields show up on the manage dataset page**
 	- **Are they viewable**
 		- Yes, provided that the CKAN instance is using the schema provided with the plugin
