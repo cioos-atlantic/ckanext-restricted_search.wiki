@@ -1,5 +1,7 @@
 The plugin uses two variables extras_eov_restricted and extras_keyword_restricted 
 
+## Variables
+
 Without changing the CIOOS SOLR schema there are a few extra fields that allow placing custom fields into the database using dynamic fields
 
     <dynamicField name="*_date" type="date" indexed="true" stored="true" multiValued="false"/>
@@ -21,7 +23,7 @@ In the future, giving restricted_eov and keywords their own field may be useful.
 **Update 2022-06-29**
 Originally the fields were placed under 'res_extras'. Based on recommendations the restricted fields will be moved to 'extras_'
 
-#Schema changes
+## Schema changes
 Right now the changes to cioos_siooc_schema.json involve copying the fields for 'keywords' and 'eov' and making another field for each.
 
 These fields are the same as their originals except for the title and field name, as well as not being marked as required.
