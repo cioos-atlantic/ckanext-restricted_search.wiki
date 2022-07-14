@@ -20,8 +20,7 @@ This means that there will be issues with using it for facets as it returns chun
 
 In the future, giving restricted_eov and keywords their own field may be useful. These would be index, stored and set as string type fields
 
-**Update 2022-06-29**
-Originally the fields were placed under 'res_extras'. Based on recommendations the restricted fields will be moved to 'extras_'
+**Update 2022-06-29:** Originally the fields were placed under 'res_extras'. Based on recommendations the restricted fields will be moved to 'extras_'
 
 ## Schema changes
 Right now the changes to cioos_siooc_schema.json involve copying the fields for 'keywords' and 'eov' and making another field for each.
