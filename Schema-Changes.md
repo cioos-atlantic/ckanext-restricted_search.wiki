@@ -29,4 +29,15 @@ These fields are the same as their originals except for the title and field name
 
 If any changes are made to either original field (say, more EOVs get added for example), the changes should be copied to the restricted version too
 
+The blocks for the base variables should begin with the following as their first line
 
+      "field_name": "keywords"
+      "field_name": "eov"
+
+1. Copy the entire block (contained within the curled braces) and paste them below the block with "field_name": "eov"
+
+2. Change the field_names to 'extras_keywords_restricted' and 'extras_eov_restricted' respectively
+
+3. Change 'required' to `false`, or add the line `"required" : false` if the original block does not have an element for "required"
+
+4. For 'extras_eov_restricted' remove 'cioos_clean_and_populate_eovs' from the "validators" field
