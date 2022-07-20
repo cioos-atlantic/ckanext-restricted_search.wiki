@@ -8,3 +8,17 @@ The plugin also allows for including/excluding datasets with restricted attribut
 ## Fields
 
 ## Searching
+
+![image](https://user-images.githubusercontent.com/23728503/180068250-1a631db4-227d-4aac-b036-87d2c40c8328.png)
+
+![image](https://user-images.githubusercontent.com/23728503/180068384-c412a7e4-76fb-466e-b069-01769071c6eb.png)
+
+Once a keyword or EOV has been selected, the page will reload and there will be a link at the top of the page labeled 'Show entries with restricted records'
+
+![image](https://user-images.githubusercontent.com/23728503/180068584-ae0fb6cb-ad6d-4a47-a425-27d5a23eb561.png)
+
+After clicking on the link, the page will update and now will include a modifier shown as 'Restricted Search: enabled'. This modifier has CKAN also search through the restricted metadata fields for matches of the data contained in the unrestricted keyword and EOV fields.
+
+![image](https://user-images.githubusercontent.com/23728503/180068694-a90a9df4-5991-4317-8443-241bf6bbbe46.png)
+
+If the user wishes to hide the datasets with fields tagged as restricted, they can click on the 'Hide entries with restricted records' link that appears where the old 'Show entries' link was previously 
