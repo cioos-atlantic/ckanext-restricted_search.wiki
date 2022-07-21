@@ -8,15 +8,27 @@ The plugin adds two new metadata fields for datasets; Restricted Keywords and Re
 
 ## Searching
 
+Restricted EOV and keyword searching takes place on the dataset page of a CKAN site. With the plugin installed the standard dataset view remains unchanged from the base CKAN styling.
+
 > ![image](https://user-images.githubusercontent.com/23728503/180068250-1a631db4-227d-4aac-b036-87d2c40c8328.png)
+
+***
+
+To perform a restricted search, either a keyword or an EOV must be selected from the facet menu (or on one of the clickable tags from a dataset page
 
 > ![image](https://user-images.githubusercontent.com/23728503/180068384-c412a7e4-76fb-466e-b069-01769071c6eb.png)
 
+> ![image](https://user-images.githubusercontent.com/23728503/180302456-29b1bd03-1db2-4c55-9e94-0dd740f5aaab.png)
+
+
+***
 
 Once a keyword or EOV has been selected, the page will reload and there will be a link at the top of the page labeled 'Show entries with restricted records'
 
 > ![image](https://user-images.githubusercontent.com/23728503/180068584-ae0fb6cb-ad6d-4a47-a425-27d5a23eb561.png)
 
+
+***
 
 After clicking on the link, the page will update and now will include a modifier shown as 'Restricted Search: enabled'. This modifier has CKAN also search through the restricted metadata fields for matches of the data contained in the unrestricted keyword and EOV fields.
 
@@ -25,6 +37,8 @@ If the user wishes to hide the datasets with fields tagged as restricted, they c
 
 > ![image](https://user-images.githubusercontent.com/23728503/180068694-a90a9df4-5991-4317-8443-241bf6bbbe46.png)
 
+
+***
 
 Datasets that are returned as a result of the restricted search are tagged with a [Restricted] tag. In the case that multiple keywords or EOVs are being searched, as long as at least one of them is restricted this tag will appear
 
