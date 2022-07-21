@@ -23,8 +23,8 @@ Page is tested for the most recent development update
 ## **Searching**
 - **Does the restricted search option come up when selecting an EOV or keyword**
 	- Yes
-- **Does the restricted search option come up when an EOV or keyword is not selected**
-	- No
+- **Is the restricted search hidden when an EOV or keyword is not selected**
+	- Yes
 - **If the EOV or keyword is removed from the filter query, does the restricted search still appear**
 	- Yes. Though it does not affect the results of the search it may be clear to find a way to remove the query addition for user clarity.
 - **Does clicking on it add the restricted search parameter to the query**
@@ -32,6 +32,12 @@ Page is tested for the most recent development update
 - **When selecting a keyword and performing a restricted search, do datasets marked with the restricted keyword appear**
 	- Yes
 - **When selecting an EOV and performing a restricted search, do datasets marked with the restricted EOV appear**
+	- Yes
+- **When searching for multiple keywords and EOVs at once, does the restricted search option still appear**
+	- Yes
+- **When searching multiple keywords/EOVs at once, are datasets with at least one restricted hidden**
+	- Yes
+- **When restricted searching multiple keywords/EOVs at once, do datasets tagged with at least one restricted appear**
 	- Yes
 
 ## **Harvesting**
