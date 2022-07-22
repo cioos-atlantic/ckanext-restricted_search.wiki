@@ -6,6 +6,16 @@ The plugin adds two new metadata fields for datasets; Restricted Keywords and Re
 
 ## Fields
 
+Restricted keywords and EOVs can be found on the dataset page below their non-restricted counterparts 
+
+Restricted keywords will be placed in their own tag box. Labels indicating the type of keyword will be placed above each box. If a dataset doesn't have any restricted keywords the default view will be used (one box, no label)
+
+> ![image](https://user-images.githubusercontent.com/23728503/180457524-c13bc0aa-c8cc-477a-a035-a3f46b6ed159.png)
+
+EOVs will similarly appear below their open counterpart. If a dataset doesn't have any restricted EOVs the lower field will not appear and the default view will be used
+
+> ![image](https://user-images.githubusercontent.com/23728503/180457981-ff2acd4b-e63a-4366-9d7e-0e07f069b10a.png)
+
 ## Searching
 
 Restricted EOV and keyword searching takes place on the dataset page of a CKAN site. With the plugin installed the standard dataset view remains unchanged from the base CKAN styling.
