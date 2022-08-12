@@ -9,9 +9,9 @@ Restricted keywords are marked in the underlying XML through the MD_KeywordClass
 
 The structure appears as
 descriptiveKeywords> MD_Keywords
->keywordClass>MD_KeywordClass
->>className
->>ontology>CI_Citation
->>>title
->>>onlineResource>CI_OnlineResource
->>>>linkage
+* keywordClass>MD_KeywordClass
+ * className
+ * ontology>CI_Citation
+  * title
+  * onlineResource>CI_OnlineResource
+   * linkage
