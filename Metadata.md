@@ -24,3 +24,9 @@ descriptiveKeywords> MD_Keywords
 \>\>\>onlineResource>CI_OnlineResource
 
 \>\>\>\>linkage
+
+# Use with CKAN
+
+The restricted search plugin uses a harvester that can process the data marked as restricted in the XML and properly create dataset fields in CKAN for the appropriate case (in development)
+
+Without the harvester from the plugin the expected use is that it will just harvest in as a regular keyword or EOV (to be tested)
