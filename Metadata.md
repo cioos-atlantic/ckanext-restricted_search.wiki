@@ -25,6 +25,78 @@ descriptiveKeywords> MD_Keywords
 
 \>\>\>\>linkage
 
+# Example Section
+
+`<mri:descriptiveKeywords>`
+
+`<mri:MD_Keywords>`
+
+`<mri:keyword>`
+
+`<gco:CharacterString>other</gco:CharacterString>`
+
+`</mri:keyword>`
+
+`<mri:keyword xsi:type="lan:PT_FreeText_PropertyType">`
+
+`<lan:PT_FreeText>`
+
+`<lan:textGroup>`
+
+`<lan:LocalisedCharacterString locale="fra">autre</lan:LocalisedCharacterString>`
+
+`</lan:textGroup>`
+
+`</lan:PT_FreeText>`
+
+`</mri:keyword>`
+
+`<mri:keywordClass>`
+
+`<mri:MD_KeywordClass>`
+
+`<mri:className xsi:type="lan:PT_FreeText_PropertyType">`
+
+`<gco:CharacterString>Restricted Keywords</gco:CharacterString>`
+
+`</mri:className>`
+
+`<mri:ontology>`
+
+`<cit:CI_Citation>`
+
+`<cit:title>`
+
+`<gco:CharacterString>VITALITY Restricted Harvesting</gco:CharacterString>`
+
+`</cit:title>`
+
+`<cit:onlineResource>`
+
+`<cit:CI_OnlineResource>`
+
+`<cit:linkage>`
+
+`<gco:CharacterString>https://github.com/cioos-atlantic/restricted_search/wiki/Metadata</gco:CharacterString>`
+
+`</cit:linkage>`
+
+`</cit:CI_OnlineResource>`
+
+`</cit:onlineResource>`
+
+`</cit:CI_Citation>`
+
+`</mri:ontology>`
+
+`</mri:MD_KeywordClass>`
+
+`</mri:keywordClass>`
+
+`</mri:MD_Keywords>`
+
+`</mri:descriptiveKeywords>`
+
 # Use with CKAN
 
 The restricted search plugin uses a harvester that can process the data marked as restricted in the XML and properly create dataset fields in CKAN for the appropriate case (in development)
