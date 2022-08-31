@@ -42,6 +42,8 @@ Page is tested for the most recent development update
 
 ## **Harvesting**
 
+For changes to take effect for the harvester ckan and ckan_fetch_harvester must both be restarted
+
 - **Are custom fields (restricted EOV and keywords) harvested?**
 	- **Does this include CKAN-to-CKAN**
 		- Yes
