@@ -23,7 +23,7 @@ descriptiveKeywords> MD_Keywords
 
 # Example Use
 
-[Sample Restricted XML Section.txt](https://github.com/cioos-atlantic/restricted_search/files/9463066/Sample.Restricted.XML.Section.txt)
+[Sample_restricted_XML_section.txt](https://github.com/cioos-atlantic/restricted_search/files/9507287/Sample_restricted_XML_section.txt)
 
 # Use with CKAN
 
