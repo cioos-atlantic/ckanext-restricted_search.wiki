@@ -12,4 +12,4 @@ The plugin also allows for including/excluding datasets with restricted attribut
 
 ## Plugin Installation and Setup
 
-See the [readme](https://github.com/JaredMclellan/restricted_search/blob/main/README.md) for instructions
+See the [readme](https://github.com/JaredMclellan/restricted_search/blob/main/README.rst) for instructions
