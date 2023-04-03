@@ -4,7 +4,7 @@ This wiki will contain a variety of useful information for the plugin
 
 ## Description
 
-The restricted search / restricted EOV & keyword plugin is an extension to CKAN (>2.9) based on the[ CIOOS-SIOOC CKAN fork](https://github.com/cioos-siooc/ckan).
+The restricted search / restricted EOV & keyword plugin is an extension to CKAN (>2.9) based on the [CIOOS-SIOOC CKAN fork](https://github.com/cioos-siooc/ckan).
 
 The plugin adds two new metadata fields for datasets; Restricted Keywords and Restricted EOVs. These two fields act similarly to regular keywords and EOVs, but are used as a notation so the user knows the data involved with those categories is restricted in some form.
 
@@ -12,4 +12,4 @@ The plugin also allows for including/excluding datasets with restricted attribut
 
 ## Plugin Installation and Setup
 
-See the [readme](https://github.com/JaredMclellan/restricted_search/blob/main/README.rst) for instructions
+See the [readme](https://github.com/cioos-atlantic/restricted_search/blob/main/README.rst) for instructions
